@@ -1,5 +1,5 @@
 output "clustername" {
-  value = module.eks.cluster_name
+  value = module.eks.name
 }
 
 output "endpoint" {
