@@ -68,6 +68,9 @@ most_recent = true
 }
 }
 
+node_security_group_tags = {
+    "karpenter.sh/discovery" = var.clustername
+  }
 
 eks_managed_node_groups = {
 default = {
